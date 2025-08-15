@@ -1,0 +1,6 @@
+C:\Users\tuan.duong\Documents\projects\AuditLogger\AuditLogger\bin\Debug\AuditLogger.dll
+C:\Users\tuan.duong\Documents\projects\AuditLogger\AuditLogger\bin\Debug\AuditLogger.pdb
+C:\Users\tuan.duong\Documents\projects\AuditLogger\AuditLogger\bin\Debug\Newtonsoft.Json.dll
+C:\Users\tuan.duong\Documents\projects\AuditLogger\AuditLogger\bin\Debug\Newtonsoft.Json.xml
+C:\Users\tuan.duong\Documents\projects\AuditLogger\AuditLogger\obj\Debug\AuditLogger.dll
+C:\Users\tuan.duong\Documents\projects\AuditLogger\AuditLogger\obj\Debug\AuditLogger.pdb
