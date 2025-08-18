@@ -36,6 +36,7 @@
       <Private>True</Private>
     </Reference>
     <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
     <Reference Include="System.Core" />
     <Reference Include="System.Xml.Linq" />
     <Reference Include="System.Data.DataSetExtensions" />
@@ -47,6 +48,7 @@
   <ItemGroup>
     <Compile Include="Attributes\AuditDisplayAttribute.cs" />
     <Compile Include="Attributes\AuditIgnoreAttribute.cs" />
+    <Compile Include="AuditContext.cs" />
     <Compile Include="AuditHelper.cs" />
     <Compile Include="AuditLogEntry.cs" />
     <Compile Include="Change.cs" />

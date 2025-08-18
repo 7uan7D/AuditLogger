@@ -1,10 +1,33 @@
-﻿using System.Collections.Generic;
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
 using System.Reflection;
+using System.ComponentModel.DataAnnotations.Schema;
 
 namespace AuditLogger
 {
     public static class AuditHelper
     {
+        public static AuditContext BuildContext<T>(T entity, string userId, string originIp)
+        {
+            if (entity == null) throw new ArgumentNullException(nameof(entity));
+
+            var entityType = entity.GetType();
+            if (entityType.Namespace != null && entityType.Namespace.Contains("System.Data.Entity.DynamicProxies"))
+            {
+                entityType = entityType.BaseType;
+            }
+            var tableAttr = entityType.GetCustomAttribute<TableAttribute>();
+            var tableName = tableAttr?.Name ?? entityType.Name;
+
+            return new AuditContext
+            {
+                UserId = userId,
+                TableName = tableName,
+                OriginIp = originIp
+            };
+        }
+
         public static Dictionary<string, Change> DiffObjects<T>(T oldObj, T newObj, string prefix = "")
         {
             var changes = new Dictionary<string, Change>();
